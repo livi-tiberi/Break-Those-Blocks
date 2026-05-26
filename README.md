@@ -55,7 +55,7 @@ Assets/Scripts/
 
 1. Clona il repository:
    ```bash
-   git clone https://github.com/tuo-username/break-those-blocks.git
+   git clone https://github.com/livi-tiberi/Break-Those-Blocks.git
    ```
 2. Apri Unity Hub, Add project from disk e seleziona la cartella clonata
 3. Apri la scena principale: Assets/Scenes/MainScene
@@ -65,7 +65,7 @@ Assets/Scripts/
 
 ## Gioca Online
 
-[Clicca qui per giocare](https://livi-tiberi.github.io/break-those-blocks)
+[Clicca qui per giocare](https://livi-tiberi.github.io/Break-Those-Blocks)
 
 Versione WebGL — nessuna installazione richiesta, gioca direttamente nel browser.
 
@@ -83,7 +83,12 @@ Versione WebGL — nessuna installazione richiesta, gioca direttamente nel brows
 
 ## Screenshot
 
-*(Aggiungi qui screenshot del gioco)*
+<img width="962" height="602" alt="Screenshot 2026-05-26 181557" src="https://github.com/user-attachments/assets/44e3ce10-df9b-401b-896d-409fdf3341d4" />
+<img width="961" height="600" alt="Screenshot 2026-05-26 181944" src="https://github.com/user-attachments/assets/d382926a-688c-4c23-b041-f76cf033449f" />
+<img width="962" height="602" alt="Screenshot 2026-05-26 181819" src="https://github.com/user-attachments/assets/18621411-bbc7-49f3-934e-f64dd83a0e56" />
+
+
+
 
 ---
 
