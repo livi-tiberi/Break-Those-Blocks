@@ -65,7 +65,7 @@ Assets/Scripts/
 
 ## Gioca Online
 
-[Clicca qui per giocare](https://tuo-username.github.io/break-those-blocks)
+[Clicca qui per giocare](https://livi-tiberi.github.io/break-those-blocks)
 
 Versione WebGL — nessuna installazione richiesta, gioca direttamente nel browser.
 
@@ -90,6 +90,7 @@ Versione WebGL — nessuna installazione richiesta, gioca direttamente nel brows
 ## Autori
 
 Sviluppato da Samuele Livi e Tiberi Alessandro
+
 Email: livitiberi1@gmail.com
 
 ---
